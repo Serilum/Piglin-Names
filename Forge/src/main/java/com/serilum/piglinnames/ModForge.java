@@ -1,7 +1,7 @@
 package com.serilum.piglinnames;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.piglinnames.forge.config.IntegrateForgeConfig;
 import com.serilum.piglinnames.forge.events.ForgePiglinEvents;
 import com.serilum.piglinnames.util.Reference;

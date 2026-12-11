@@ -1,6 +1,6 @@
 package com.serilum.piglinnames.events;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.piglinnames.util.Names;
 import com.serilum.piglinnames.util.Reference;
 import net.minecraft.world.entity.Entity;

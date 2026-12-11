@@ -1,7 +1,7 @@
 package com.serilum.piglinnames;
 
-import com.natamus.collective.config.DuskConfigCustomFile;
-import com.natamus.collective.config.GenerateJSONFiles;
+import com.serilum.collective.config.DuskConfigCustomFile;
+import com.serilum.collective.config.GenerateJSONFiles;
 import com.serilum.piglinnames.config.ConfigHandler;
 import com.serilum.piglinnames.data.Variables;
 import com.serilum.piglinnames.util.Names;

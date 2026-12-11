@@ -1,6 +1,6 @@
 package com.serilum.piglinnames.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.piglinnames.util.Reference;
 
 import java.util.Arrays;

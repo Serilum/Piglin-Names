@@ -1,6 +1,6 @@
 package com.serilum.piglinnames.util;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.monster.piglin.AbstractPiglin;
